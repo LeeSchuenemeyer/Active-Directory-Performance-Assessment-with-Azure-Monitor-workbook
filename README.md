@@ -1,4 +1,4 @@
-# Active Directory Performance Assessment workbook (v4)
+# Active Directory Performance Assessment workbook (v5)
 ## Overview
 Do you know how to monitor **_custom_** performance counters by using Log Analytics and the Azure Monitor workbooks?
 In this case, I will use the Active Directory Domain Controllers as example. Below, you will be able to find an Azure Workbook to assess the essential Active Directory performance counters.
@@ -55,6 +55,11 @@ It allows the detailed analysis of the selected counter and computer. Customized
 ----
 **Version History**
 
+_v5_ (8/25/2025)
+-- 5.01
+- Workbooks: Added new counters and metrics for tracking specific Active Directory Events
+- Templatized Data Collection Rules to prompt for parameters on installation.
+  
 _v4_ (11/01/2024)
 - Workbook: Typos and links improved. Added Top tables to Operating System tab.
 - Data Collection Rule _template_ provided.
